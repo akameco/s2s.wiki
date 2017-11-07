@@ -21,11 +21,9 @@ For advanced usage, there are [examples](https://github.com/akameco/s2s/tree/mas
 
 <img src="https://github.com/akameco/logos/blob/master/s2s/s2s-concept.png?raw=true" height=600 />
 
-### 利点
-
-- エディタにロックインされません。AtomでもVSCodeでも使えます。
-- s2s自体にロックインされません。単なるBabelPluginを書くだけで拡張できます。
-
+## Pros
+- You can use any editors. They are Atom and VSCode and more.
+- You can write any features. s2s just runs BabelPlugins.
 
 ## Articles
 ### 日本語
