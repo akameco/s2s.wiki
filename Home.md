@@ -17,7 +17,7 @@ For advanced usage, there are [examples](https://github.com/akameco/s2s/tree/mas
 ## Concept
 - s2s generates the new source codes from your source code in real time.
 - s2s watches your editor and makes snippets.
-- s2s apply them into the source code with a BabelPlugin when it matched the name of changed file.
+- s2s runs a BabelPlugin to apply the rusults into the source codes, when it matched the name of changed file.
 
 <img src="https://github.com/akameco/logos/blob/master/s2s/s2s-concept.png?raw=true" height=600 />
 
