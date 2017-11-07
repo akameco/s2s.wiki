@@ -8,17 +8,17 @@
 [![styled with prettier](https://img.shields.io/badge/styled_with-prettier-ff69b4.svg)](https://github.com/prettier/prettier)
 [![lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lernajs.io/)
 
-## ASTのパワーによる超高速コーディング
+## A tool for fast coding with AST analysis
 
 <img src="https://raw.githubusercontent.com/akameco/s2s-examples/master/media/demo.gif" />
 
-詳しくは、[examples](https://github.com/akameco/s2s/tree/master/examples)を見てください。
+For advanced usage, there are [examples](https://github.com/akameco/s2s/tree/master/examples).
 
-## コンセプト
-ソースコードからソースコードへのリアルタイムコード生成。
-あなたのエディタを監視して、リアルタイムにコードを生成します。
+## Concept
+s2s generates the new source codes from your source code in real time.
+s2s watches your editor and makes snippets.
 
-変更したファイル名が一致すると、単一のBabelPluginを実行し、それをコードへと反映します。
+s2s apply them into the source code with a BabelPlugin when it matched the name of changed file.
 
 <img src="https://github.com/akameco/logos/blob/master/s2s/s2s-concept.png?raw=true" height=600 />
 
