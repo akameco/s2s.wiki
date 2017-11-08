@@ -18,18 +18,20 @@ module.exports = {
 必須項目は、`test`と`plugin`です。
 `test`は、対象とするファイルを正規表現で指定します。
 `plugin`は`.babelrc`の指定方法と同様にプラグイン名、オプションが必要な場合は、配列で渡すことが可能です。
+`handler`については、後述します。     
 
 ```js
 type EventType = 'add' | 'change' | 'unlink'
 type Only = EventType[]
 type PluginOpts = PluginName | [PluginName, Object]
 
-type Plugin = {|
+export type Plugin = {|
   test: RegExp,
   plugin: PluginOpts,
+  handler?: HanlderFunc,
   only?: Only,
-  input?: FileName,
-  output?: FileName,
+  input?: string,
+  output?: string,
 |}
 ```
 
@@ -46,3 +48,28 @@ type Template = {|
   output?: Path,
 |}
 ```
+
+### handler
+ハンドラーとは何かというと、プラグインを処理するパーサを指定することが出来ます。
+webpackのloaderを思い浮かべていただくとわかりやすいでしょう。
+デフォルトでは、Babelで処理しますが、代わりにtypescriptを使うことが出来ます。        
+詳しくは、Exampleを参照してください。
+        
+[Example typescript](https://github.com/akameco/s2s/tree/master/examples/typescript)
+
+handlerはCodeを受け取ってCodeを返す`HandlerFunc`型を取ります。 
+
+```js
+type Code = string
+type Path = string
+
+type HandlerOpts = {
+  eventPath: Path,
+  filename: Path,
+  plugin: Plugin,
+}
+
+type HanlderFunc = (code: Code, opts: HandlerOpts) => Code
+```
+
+ 
