@@ -1,14 +1,14 @@
-## クイックスタート
-では、本当に小さいサンプルから始めましょう。
-しかし、s2sの力を知るには十分です。
+## Quick Start
+This is short example.
+It is enough to know the power of s2s :)
 
-はじめに取り組むのは、以下のように、Flowの型情報を利用して、変数の初期化を自動で行うサンプルです。
+It's a first example that s2s initialize variables with the type infomations in Flow.
 
 [![https://gyazo.com/c6de73c7c9044520fbbca95881c2a927](https://i.gyazo.com/c6de73c7c9044520fbbca95881c2a927.gif)](https://gyazo.com/c6de73c7c9044520fbbca95881c2a927)
 
-### 準備
+### Preparation
 
-レポジトリをクローンし、依存をインストールしてください。
+Clone the repository and install dependencies.
 
 ```
 $ git clone --depth=1 git@github.com:akameco/s2s.git
@@ -17,13 +17,15 @@ $ yarn
 // or npm install
 ```
 
-### 使い方
+### Usage
 
-ルートにある`s2s.config.js`を確認してください。
-これが、s2sの設定ファイルです。
-watchで監視するディレクトリを指定し、pluginsは配列を指定します。
-もし、webpackに馴染みがあれば似たように書けるでしょう。
-詳しい設定については、[Config](https://github.com/akameco/s2s/tree/master/docs/ja/config.md)を確認してください。
+Check out `s2s.config.js` in the root of the project. This is a setting file.
+
+`watch` set an direcotry that s2s watches, and `plugins` set an array of the plugins.
+
+You can write easy the file if you are familer with webpack.
+
+For more infomations, see [Config](./docs/en/config.md).
 
 ```js
 module.exports = {
@@ -39,20 +41,15 @@ module.exports = {
 
 ### Run
 
-s2sの前にflowを実行しておく必要があります。
-
 ```
-$ yarn run flow
-```
-
-そして、s2sを起動します。
-
-```
+$ yarn run flow init # you have to run it before to run s2s
 $ yarn run s2s
 ```
 
-`src/index.js`をエディタで開いて、`var user: User`と入力し保存してください。
-初期値が自動生成されましたか？
+Opened `src/index.js` with your favorite editor, type `var user: User` and save it.
 
-これで、クリックスタートを終わります。
-ご苦労様でした。
+Would s2s generate default values?
+
+It finishes Quick Start. Thanks!
+
+See [Getting Started Exmaple](./examples/getting-started)
