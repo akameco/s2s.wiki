@@ -33,26 +33,3 @@ For advanced usage, there are [examples](https://github.com/akameco/s2s/tree/mas
 
 ## Users
 [SSconnect/ssconnect]( https://github.com/SSconnect/ssconnect)
-
-> もし、あなたの会社やプロジェクトでs2sを使っている場合は、プルリクエストを送ってリストに追加してくださると嬉しいです。(アルファベット順でお願いします)
-
-## 貢献
-どのような貢献でもウェルカムです。
-
-また、このレポジトリは、[all-contributors](https://github.com/kentcdodds/all-contributors)Specに従って運用しています。
-
-あたながコードとテストを書いて貢献した場合、以下のコマンドを打ってください。
-
-```
-$ yarn run all-contributors GitHubのアカウント名 code,test
-```
-
-また、ドキュメントの追加や修正を行った場合は以下のコマンドです。
-
-```
-$ yarn run all-contributors GitHubのアカウント名 doc
-```
-
-詳しくは、[all-contributors](https://github.com/kentcdodds/all-contributors)を参照してください。
-
-どのような貢献でも待っています。
